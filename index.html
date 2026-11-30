@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لمسة | أزياء محتشمة</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f3;--ink:#2b2522;--mute:#8a7f78;--accent:#9c6b4e;--line:#ece4dc;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1200px;margin:auto;padding:0 20px}
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:8px}
+header{position:sticky;top:0;z-index:20;background:#fffdfb;border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.logo{font-size:28px;font-weight:800;letter-spacing:1px;color:var(--accent)}
+.links{display:flex;gap:26px;font-weight:500}
+.links a:hover,.links a.on{color:var(--accent)}
+.icons{display:flex;gap:14px;align-items:center}
+.icons button{background:none;border:0;font-size:20px;cursor:pointer;position:relative}
+.count{position:absolute;top:-6px;left:-8px;background:var(--accent);color:#fff;font-size:11px;border-radius:50%;width:18px;height:18px;display:grid;place-items:center}
+.menu{display:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:480px;background:#efe6dd}
+.hero div{padding:60px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.hero h1{font-size:46px;line-height:1.2}
+.hero p{color:var(--mute);font-size:18px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 32px;border-radius:30px;font-weight:700;border:0;cursor:pointer;font-family:inherit;width:fit-content}
+.btn:hover{background:var(--accent)}
+section{padding:60px 0}
+h2{font-size:30px;text-align:center;margin-bottom:30px}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.cat{cursor:pointer;text-align:center}
+.cat .im{aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid transparent;transition:.2s}
+.cat:hover .im,.cat.on .im{border-color:var(--accent)}
+.cat b{display:block;margin-top:10px}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.tabs button{border:1px solid var(--line);background:#fff;padding:8px 20px;border-radius:20px;font-family:inherit;cursor:pointer}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.p{background:var(--card);border-radius:12px;overflow:hidden;transition:.2s}
+.p:hover{box-shadow:0 10px 30px #0001;transform:translateY(-3px)}
+.p .im{aspect-ratio:3/4;position:relative;overflow:hidden;background:#eee}
+.tag{position:absolute;top:12px;right:12px;background:var(--accent);color:#fff;font-size:12px;padding:3px 10px;border-radius:12px}
+.p .in{padding:14px}
+.p small{color:var(--mute)}
+.p h3{font-size:16px;margin:2px 0 6px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:800}.price s{color:var(--mute);font-weight:400;font-size:13px;margin-right:6px}
+.add{background:var(--bg);border:1px solid var(--line);border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:18px}
+.add:hover{background:var(--ink);color:#fff}
+.banner{background:var(--accent);color:#fff;text-align:center;padding:50px 20px;border-radius:16px}
+.banner h2{margin-bottom:10px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.feat div{background:#fff;padding:24px;border-radius:12px}.feat i{font-size:28px;font-style:normal}
+footer{background:var(--ink);color:#d8cfc8;padding:50px 0 20px}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:12px}footer li{list-style:none;margin:6px 0;font-size:14px}
+.copy{text-align:center;font-size:13px;margin-top:30px;border-top:1px solid #444;padding-top:20px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,100px);background:var(--ink);color:#fff;padding:12px 24px;border-radius:30px;transition:.3s;z-index:50}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:900px){
+ .links{display:none;position:absolute;top:70px;right:0;left:0;background:#fff;flex-direction:column;padding:20px;gap:14px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.menu{display:block}
+ .hero{grid-template-columns:1fr}.hero div{padding:40px 20px}.hero h1{font-size:34px}.hero .pic{height:320px}
+ .cats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr);gap:12px}
+ .feat,.fcols{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="bar">شحن مجاني للطلبات فوق 50 دينار ✨ خصم 20% على تشكيلة الشتاء</div>
+<header><nav class="wrap">
+  <a href="#" class="logo">لمسة</a>
+  <div class="links" id="links">
+    <a href="#" class="on">الرئيسية</a>
+    <a href="#shop" data-c="عبايات">عبايات</a>
+    <a href="#shop" data-c="حجابات">حجابات</a>
+    <a href="#shop" data-c="فساتين">فساتين</a>
+    <a href="#shop" data-c="جلابيات">جلابيات</a>
+    <a href="#shop" data-c="الكل">وصل حديثاً</a>
+    <a href="#contact">تواصل معنا</a>
+  </div>
+  <div class="icons">
+    <button title="بحث">🔍</button>
+    <button title="المفضلة">♡</button>
+    <button title="السلة">🛍️<span class="count" id="count">0</span></button>
+    <button class="menu" onclick="links.classList.toggle('open')">☰</button>
+  </div>
+</nav></header>
+
+<div class="hero">
+  <div>
+    <small style="color:var(--accent);font-weight:700">تشكيلة شتاء 2026</small>
+    <h1>أناقة محتشمة<br>تليق بكِ</h1>
+    <p>عبايات، حجابات وفساتين بتصاميم عصرية وخامات مريحة لكل يوم.</p>
+    <a href="#shop" class="btn">تسوقي الآن</a>
+  </div>
+  <div class="pic" style="padding:0"><img src="https://loremflickr.com/800/700/hijab,fashion?lock=11" alt=""></div>
+</div>
+
+<section class="wrap">
+  <h2>تسوقي حسب القسم</h2>
+  <div class="cats" id="cats"></div>
+</section>
+
+<section class="wrap" id="shop">
+  <h2>منتجاتنا</h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="wrap"><div class="banner">
+  <h2>خصم 20% على أول طلب</h2>
+  <p style="margin-bottom:20px">استخدمي الكود <b>LAMSA20</b> عند الدفع</p>
+  <a href="#shop" class="btn" style="background:#fff;color:var(--ink)">تسوقي العروض</a>
+</div></section>
+
+<section class="wrap"><div class="feat">
+  <div><i>🚚</i><h4>توصيل سريع</h4><small>خلال 2-3 أيام</small></div>
+  <div><i>↩️</i><h4>استبدال سهل</h4><small>خلال 14 يوم</small></div>
+  <div><i>💳</i><h4>الدفع عند الاستلام</h4><small>أو بالبطاقة</small></div>
+  <div><i>💬</i><h4>خدمة عملاء</h4><small>على مدار الساعة</small></div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div class="fcols">
+    <div><div class="logo" style="margin-bottom:10px">لمسة</div><p style="font-size:14px">متجر أزياء نسائية محتشمة، نهتم بالتفاصيل لتكوني بأجمل إطلالة.</p></div>
+    <div><h4>الأقسام</h4><ul><li>عبايات</li><li>حجابات</li><li>فساتين</li><li>جلابيات</li></ul></div>
+    <div><h4>مساعدة</h4><ul><li>سياسة الاستبدال</li><li>الشحن والتوصيل</li><li>الأسئلة الشائعة</li></ul></div>
+    <div><h4>تواصل معنا</h4><ul><li>📞 0790000000</li><li>📍 عمّان، الأردن</li><li>Instagram · WhatsApp</li></ul></div>
+  </div>
+  <div class="copy">© 2026 لمسة. جميع الحقوق محفوظة</div>
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const cats=[["عبايات","abaya"],["حجابات","hijab"],["فساتين","modest,dress"],["جلابيات","kaftan"],["بلايز","blouse,women"],["تنانير","skirt,women"]];
+const names={عبايات:["عباية كريب سادة","عباية مطرزة","عباية كتان","عباية بشت"],حجابات:["حجاب شيفون","طرحة جيرسي","حجاب قطن","شال حرير"],فساتين:["فستان ميدي","فستان سهرة","فستان كاجوال","فستان مورد"],جلابيات:["جلابية مغربية","جلابية مطرزة","قفطان ناعم"],بلايز:["بلوزة طويلة","قميص واسع","بلوزة ساتان"],تنانير:["تنورة بليسيه","تنورة جينز طويلة","تنورة كلوش"]};
+let products=[],id=0;
+cats.forEach(([c,k])=>names[c].forEach(n=>{id++;const p=15+((id*7)%40);products.push({id,c,n,k,p,old:id%3==0?p+10:0,tag:id%5==0?"جديد":id%3==0?"خصم":""})}));
+const img=(k,i)=>`https://loremflickr.com/400/530/${k}?lock=${i}`;
+let cur="الكل",cart=0;
+document.getElementById("cats").innerHTML=cats.map(([c,k],i)=>`<div class="cat" data-c="${c}"><div class="im"><img src="${img(k,100+i)}" alt="${c}" loading="lazy"></div><b>${c}</b></div>`).join("");
+document.getElementById("tabs").innerHTML=["الكل",...cats.map(x=>x[0])].map(c=>`<button data-c="${c}">${c}</button>`).join("");
+function render(){
+  document.querySelectorAll("[data-c]").forEach(e=>e.classList.toggle("on",e.dataset.c==cur&&!e.closest("#links")));
+  document.getElementById("grid").innerHTML=products.filter(p=>cur=="الكل"||p.c==cur).map(p=>`
+  <div class="p"><div class="im">${p.tag?`<span class="tag">${p.tag}</span>`:""}<img src="${img(p.k,p.id)}" alt="${p.n}" loading="lazy"></div>
+  <div class="in"><small>${p.c}</small><h3>${p.n}</h3><div class="row"><span class="price">${p.p} د.أ${p.old?`<s>${p.old} د.أ</s>`:""}</span><button class="add" onclick="add('${p.n}')">+</button></div></div></div>`).join("");
+}
+function add(n){cart++;count.textContent=cart;toast.textContent=`تمت إضافة "${n}" إلى السلة`;toast.classList.add("show");clearTimeout(window.t);window.t=setTimeout(()=>toast.classList.remove("show"),2000)}
+document.addEventListener("click",e=>{const el=e.target.closest("[data-c]");if(!el)return;cur=el.dataset.c;render();links.classList.remove("open");document.getElementById("shop").scrollIntoView({behavior:"smooth"});e.preventDefault()});
+render();
+</script>
+</body>
+</html>
