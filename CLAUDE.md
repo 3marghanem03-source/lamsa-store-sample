@@ -17,7 +17,7 @@ Client sample: Arabic (RTL) women's modest-wear store (abayas, hijabs, dresses).
 
 ## Status
 - [x] First version built + committed locally (git, branch `main`)
-- [ ] Push to GitHub (`lamsa-store-sample`, public) + enable GitHub Pages
+- [x] Push to GitHub (`lamsa-store-sample`, public) + enable GitHub Pages
       → live URL: https://3marghanem03-source.github.io/lamsa-store-sample/
 - [ ] User still needs to send the reference link → match the design to it
 - [ ] Replace placeholder images with real client photos
