@@ -5,7 +5,8 @@ Client sample: Arabic (RTL) women's modest-wear store (abayas, hijabs, dresses).
 ## Structure
 - `index.html` — the whole site in one file (inline CSS + JS). No build step; open it directly in a browser.
 - Products are generated in JS from the `cats` and `names` arrays at the bottom of the file.
-- Images are random placeholders from `loremflickr.com` (keyword + `lock` id). Swap them for real client photos later.
+- Images: `hero.jpg` (client-provided) is the full-screen hero background; product/category images reuse it with CSS colour tints (loremflickr was down). Swap for real product photos later.
+- No emojis anywhere on the page (user request); icons are inline SVG.
 - Font: Tajawal (Google Fonts). Colors are CSS variables in `:root`.
 
 ## Features
